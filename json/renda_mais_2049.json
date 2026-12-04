@@ -2,10 +2,10 @@
   "nome_original": "Tesouro Renda+ Aposentadoria Extra",
   "nome_padrao": "RENDA_MAIS_2049",
   "vencimento": "15/12/2049",
-  "data_base": "02/12/2026",
+  "data_base": "03/12/2026",
   "taxa_compra_manha": "7,20",
   "taxa_venda_manha": "7,32",
-  "pu_compra_manha": "2096,00",
-  "pu_venda_manha": "2070,11",
-  "pu_base_manha": "2070,11"
+  "pu_compra_manha": "2096,81",
+  "pu_venda_manha": "2070,92",
+  "pu_base_manha": "2070,92"
 }
