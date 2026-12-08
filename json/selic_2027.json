@@ -2,10 +2,10 @@
   "nome_original": "Tesouro Selic",
   "nome_padrao": "SELIC_2027",
   "vencimento": "01/03/2027",
-  "data_base": "04/12/2026",
+  "data_base": "07/12/2026",
   "taxa_compra_manha": "0,07",
   "taxa_venda_manha": "0,08",
-  "pu_compra_manha": "20445,64",
-  "pu_venda_manha": "20434,66",
-  "pu_base_manha": "20434,66"
+  "pu_compra_manha": "20455,97",
+  "pu_venda_manha": "20445,00",
+  "pu_base_manha": "20445,00"
 }
