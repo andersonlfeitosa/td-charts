@@ -2,10 +2,10 @@
   "nome_original": "Tesouro IGPM+ com Juros Semestrais",
   "nome_padrao": "IGPM_2031",
   "vencimento": "01/01/2031",
-  "data_base": "07/12/2026",
-  "taxa_compra_manha": "7,61",
-  "taxa_venda_manha": "7,73",
-  "pu_compra_manha": "8216,12",
-  "pu_venda_manha": "8182,72",
-  "pu_base_manha": "8182,72"
+  "data_base": "08/12/2026",
+  "taxa_compra_manha": "7,60",
+  "taxa_venda_manha": "7,72",
+  "pu_compra_manha": "8222,38",
+  "pu_venda_manha": "8188,99",
+  "pu_base_manha": "8188,99"
 }
