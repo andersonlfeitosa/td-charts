@@ -2,10 +2,10 @@
   "nome_original": "Tesouro Prefixado",
   "nome_padrao": "PREFIXADO_2028",
   "vencimento": "01/01/2028",
-  "data_base": "11/12/2026",
-  "taxa_compra_manha": "13,65",
-  "taxa_venda_manha": "13,77",
-  "pu_compra_manha": "874,54",
-  "pu_venda_manha": "873,13",
-  "pu_base_manha": "873,13"
+  "data_base": "14/12/2026",
+  "taxa_compra_manha": "13,67",
+  "taxa_venda_manha": "13,79",
+  "pu_compra_manha": "874,83",
+  "pu_venda_manha": "873,42",
+  "pu_base_manha": "873,42"
 }
