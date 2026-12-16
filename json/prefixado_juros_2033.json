@@ -2,10 +2,10 @@
   "nome_original": "Tesouro Prefixado com Juros Semestrais",
   "nome_padrao": "PREFIXADO_JUROS_2033",
   "vencimento": "01/01/2033",
-  "data_base": "14/12/2026",
-  "taxa_compra_manha": "14,39",
-  "taxa_venda_manha": "14,51",
-  "pu_compra_manha": "881,37",
-  "pu_venda_manha": "876,92",
-  "pu_base_manha": "876,92"
+  "data_base": "15/12/2026",
+  "taxa_compra_manha": "14,29",
+  "taxa_venda_manha": "14,41",
+  "pu_compra_manha": "885,16",
+  "pu_venda_manha": "880,70",
+  "pu_base_manha": "880,70"
 }
