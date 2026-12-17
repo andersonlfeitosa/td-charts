@@ -2,10 +2,10 @@
   "nome_original": "Tesouro IPCA+ com Juros Semestrais",
   "nome_padrao": "IPCA_JUROS_2030",
   "vencimento": "15/08/2030",
-  "data_base": "15/12/2026",
-  "taxa_compra_manha": "7,31",
-  "taxa_venda_manha": "7,43",
-  "pu_compra_manha": "4702,91",
-  "pu_venda_manha": "4683,37",
-  "pu_base_manha": "4683,37"
+  "data_base": "16/12/2026",
+  "taxa_compra_manha": "7,30",
+  "taxa_venda_manha": "7,42",
+  "pu_compra_manha": "4706,82",
+  "pu_venda_manha": "4687,30",
+  "pu_base_manha": "4687,30"
 }
