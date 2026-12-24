@@ -2,10 +2,10 @@
   "nome_original": "Tesouro IPCA+",
   "nome_padrao": "IPCA_2035",
   "vencimento": "15/05/2035",
-  "data_base": "22/12/2026",
-  "taxa_compra_manha": "7,43",
-  "taxa_venda_manha": "7,55",
-  "pu_compra_manha": "2641,45",
-  "pu_venda_manha": "2615,58",
-  "pu_base_manha": "2615,58"
+  "data_base": "23/12/2026",
+  "taxa_compra_manha": "7,37",
+  "taxa_venda_manha": "7,49",
+  "pu_compra_manha": "2658,60",
+  "pu_venda_manha": "2629,19",
+  "pu_base_manha": "2629,19"
 }
