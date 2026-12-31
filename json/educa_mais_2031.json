@@ -2,10 +2,10 @@
   "nome_original": "Tesouro Educa+",
   "nome_padrao": "EDUCA_MAIS_2031",
   "vencimento": "15/12/2031",
-  "data_base": "29/12/2026",
-  "taxa_compra_manha": "6,95",
-  "taxa_venda_manha": "7,07",
-  "pu_compra_manha": "4087,47",
-  "pu_venda_manha": "4074,70",
-  "pu_base_manha": "4074,70"
+  "data_base": "30/12/2026",
+  "taxa_compra_manha": "6,87",
+  "taxa_venda_manha": "6,99",
+  "pu_compra_manha": "4101,55",
+  "pu_venda_manha": "4083,89",
+  "pu_base_manha": "4083,89"
 }
